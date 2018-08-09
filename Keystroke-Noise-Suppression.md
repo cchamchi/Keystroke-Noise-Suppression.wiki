@@ -115,7 +115,7 @@ keyboad, talker,  마이크 위치에 따라 최대 15dB 정도 감쇠가 가능
 
 
 
-상용 솔루션 
+# 상용 솔루션 
 시넵틱스 audiosmart(프렌즈 전처리 HW솔루션 업체)
 
 https://www.synaptics.com/sites/default/files/audiosmart-voice-speech-processing_0.pdf
